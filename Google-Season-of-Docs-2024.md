@@ -11,7 +11,6 @@
 1. [How to apply](#how-to-apply)
 2. [About our organization](#about-our-organization)
 3. [Project Idea: Main Project Developer Documentation Audit and update](#main-project-developer-documentation-audit-and-update)
-4. [Project Idea: Apps development Documentation Audit and update](#apps-development-documentation-audit-and-update)
 5. [Timeline](#timeline)
 6. [Budget](#budget)
 
@@ -44,9 +43,11 @@ Every day new contributors post questions about Development setup, contribution,
 
 ### Project scope
 
+The project includes only the main application project, which excludes any action inside of other documentations, such as: Desktop App, Mobile App, Apps-Engine, Chat Engine, and BOTS
+
 * Check and analyze main project [GitHub issues](https://github.com/RocketChat/Rocket.Chat/issues), [Rocket.Chat forum](https://forums.rocket.chat/), and [community channels](https://open.rocket.chat) data to find the areas to improve the main project documentation
 * Update [main project documentation](https://developer.rocket.chat) homepage with resources and fast links for most visited pages
-* Reorganize documentation structure to better-fit contributor needs and interests
+* Reorganize documentation structure to better fit contributor needs and interests
 * Rewrite and improve [Contribution guidelines](https://developer.rocket.chat/contribute-to-rocket.chat/modes-of-contribution) and How to start contributing
 * Update the [Server (main project) Repository Structure](https://developer.rocket.chat/open-source-projects/server/repository-structure) documentation with current structure and packages explanations
 * Improve and update the [troubleshooting page](https://developer.rocket.chat/contribute-to-rocket.chat/modes-of-contribution/participate-in-rocket.chat-development/troubleshooting) for the most common scenarios and systems that are reported in the community channels (GitHub, forum, and community channels)
@@ -68,52 +69,6 @@ Every day new contributors post questions about Development setup, contribution,
 * Reduction in the number of open questions found in our public channels
 * Increase in pull request numbers to the main project
 * Increased coverage of well-known contributor pain points
-
----
-
-### Apps development Documentation Audit and update  
-
-#### The Problem
-
-Developing apps to enhance Rocket.Chat's functionality offers a more straightforward approach than delving into its extensive code base. However, there's a noticeable gap in the documentation available for app developers.
-
-Navigating our current documentation proves challenging for newcomers to app development. The available information lacks the necessary detail and clarity, turning what could be an efficient development process into a protracted and sometimes discouraging experience. This scenario often leads to developers feeling overwhelmed, potentially causing them to abandon their projects entirely.
-
-Presently, app development for Rocket.Chat can be daunting without direct assistance from seasoned app developers or our internal team, due to outdated information.
-
-**Existing documentation page:** [https://developer.rocket.chat/apps-engine/rocket.chat-apps-engine](https://developer.rocket.chat/apps-engine/rocket.chat-apps-engine)
-
-### Project scope
-
-* Check and analyze main project [GitHub issues](https://github.com/RocketChat/Rocket.Chat/issues), [Rocket.Chat forum](https://forums.rocket.chat/), and [community channels](https://open.rocket.chat) data to find the areas to improve the main project documentation
-* Update outdated information about the [Apps.Engine documentation](https://developer.rocket.chat/apps-engine/rocket.chat-apps-engine)
-* Create or improve/update HowTo guides for:
-  * Create a slash command app ([existing doc](https://developer.rocket.chat/apps-engine/extend-app-capabilities/slash-commands/slash-command-examples))
-  * Call external APIs ([existing doc](https://developer.rocket.chat/apps-engine/extend-app-capabilities/http-requests))
-  * Use UI elements to interact with the user or app ([existing doc](https://developer.rocket.chat/apps-engine/extend-app-capabilities/apps-engine-user-interface))
-  * Handle permissions ([existing doc](https://developer.rocket.chat/apps-engine/app-permission-system))
-  * Add a configurations page to your app ([existing doc](https://developer.rocket.chat/apps-engine/app-configuration))
-  * Persist data ([existing doc](https://developer.rocket.chat/apps-engine/app-data-persistence))
-  * Add internationalization to your app ([existing doc](https://developer.rocket.chat/apps-engine/app-internationalization))
-  * Register API endpoint ([existing doc](https://developer.rocket.chat/apps-engine/adding-features/registering-api-endpoints))
-  * OAuth with external applications ([existing doc](https://developer.rocket.chat/apps-engine/adding-features/oauth2-client))
-  * Schedule tasks that run in a defined period ([existing doc](https://developer.rocket.chat/apps-engine/adding-features/scheduler-api))
-  * Debug your app
-  * Publish the app in the Rocket.Chat marketplace ([existing doc](https://developer.rocket.chat/apps-engine/app-submission-to-the-marketplace))
-
-### Out of scope
-
-* Tech writers won't develop and change the GitHub project structure
-* Tech writers won't be implementing new tools
-
-### How would we measure success?
-
-* Reduction in GitHub issues related to app development
-* Reduction in the number of open questions found in our public community server and Forum
-* Increased apps published in the marketplace
-* Increased documentation visits
-
----
 
 ### What skills would a technical writer need to work on this project?
 
