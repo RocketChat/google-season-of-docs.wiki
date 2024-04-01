@@ -102,3 +102,7 @@ The budget consists of tech writer payment, swags, subscriptions, and up to 3 vo
 | Documentation Tool subscription     | 300USD   | 13300USD      | Writer + Administrator|
 | **TOTAL**                           |          | 13300USD      |                       |
 ### 
+
+### Additional information
+
+Rocket.Chat participated in [GSoD 2019](https://developers.google.com/season-of-docs/docs/2019/participants/project-rocketchat) and has a long history of [participation in GSoC](https://github.com/RocketChat/google-summer-of-code/tree/main), we have been participating for 8 years in a row since 2017 (2017, 2018, 2019, 2020, 2021, 2022, 2023 and now 2024) it's notable the difference and the importance of contributions that come from those projects, that's why every year we want to join the party! 
