@@ -30,7 +30,7 @@ Rocket.Chat is a team chat platform written in full-stack Typescript. It offers 
 
 Rocket.Chat is now installed on over 500k servers and counts over 12m users worldwide.  Federated communication support extends our reach exponentially. 
 
-Users can set up Rocket.Chat on cloud or by hosting their own servers on-premises. Thanks to its extension support via Rocket.Chat Apps, and rich APIs, startups and innovators have customized Rocket.Chat into new products and services. Omnichannel extends reach to wherever user may be including WhatsApp, Instagram, Facebook Messenger and more.  Increasingly, innovators in Generative AI  and LLM app developers are launching their concepts on the Rocket.Chat platform to keep all data flows and communications 100% private and secure. 
+Users can set up Rocket.Chat on cloud or by hosting their own servers on-premises. Thanks to its extension support via Rocket.Chat Apps, and rich APIs, startups and innovators have customized Rocket.Chat into new products and services. Omnichannel extends reach to wherever users may be including WhatsApp, Instagram, Facebook Messenger and more.  Increasingly, innovators in Generative AI and LLM app developers are launching their concepts on the Rocket.Chat platform which keeps all data flows and communications 100% private and secure. 
 
 Rocket.Chat has won multiple prizes such as a 2016 Bossie Award for Best Open Source Application and first prize in the 2017 edition of All Things Open’s Startup Competition.
 
@@ -111,4 +111,4 @@ The budget consists of tech writer payment, swags, subscriptions, and up to 3 vo
 
 ### Additional information
 
-Rocket.Chat participated in [Google Season of DOcs 2019](https://developers.google.com/season-of-docs/docs/2019/participants/project-rocketchat).   We have a solid history of [Google Summer of Code participation](https://github.com/RocketChat/google-summer-of-code/tree/main).    We sincerely believe that participation in Google Season of Docs will help us greatly improve our understanding of documentation for our contributors community, and are eager to introduce interested professional tech writers to the world of open source.  
+Rocket.Chat participated in [Google Season of Docs 2019](https://developers.google.com/season-of-docs/docs/2019/participants/project-rocketchat).   We have a solid history of [Google Summer of Code participation](https://github.com/RocketChat/google-summer-of-code/tree/main).    We sincerely believe that participation in Google Season of Docs will help us greatly improve our understanding of documentation for our contributors community, and are eager to introduce interested professional tech writers to the world of open source.  
